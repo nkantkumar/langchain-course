@@ -1,0 +1,1 @@
+[MOCK RESPONSE] LangChain is a framework that allows you to build applications using Large Language Models (LLMs) by chaining together different prompts, models, and tools. This mock response is loaded locally from sample_response.txt to save API credits.
