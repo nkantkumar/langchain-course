@@ -1,11 +1,10 @@
-import os
 from dotenv import load_dotenv
+load_dotenv(override=True)
+
+import os
 from langchain_google_genai import ChatGoogleGenerativeAI
 
 def main() -> None:
-    # Load environment variables from .env file
-    load_dotenv()
-    
     # Ensure GOOGLE_API_KEY is configured
     api_key = os.environ.get("GOOGLE_API_KEY")
     if not api_key:
