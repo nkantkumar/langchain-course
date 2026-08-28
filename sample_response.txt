@@ -1,1 +1,1 @@
-[MOCK RESPONSE] LangChain is a framework that allows you to build applications using Large Language Models (LLMs) by chaining together different prompts, models, and tools. This mock response is loaded locally from sample_response.txt to save API credits.
+[MOCK RESPONSE] The current temperature in Mumbai is 29°C with high humidity (84%) and scattered clouds. (Local Mock Data from sample_response.txt)
